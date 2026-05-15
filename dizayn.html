@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEDIA SITE</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: aqua;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            padding: 20px;
+            background-color: aqua;
+        }
+
+        h2 {
+            margin-top: 40px;
+        }
+
+        audio, video {
+            width: 80%;
+            max-width: 600px;
+            margin-top: 15px;
+        }
+
+        iframe {
+            width: 80%;
+            max-width: 600px;
+            height: 350px;
+            margin-top: 15px;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 15px;
+            background-color: aqua;
+        }
+
+        @media (max-width: 600px) {
+            audio, video, iframe {
+                width: 95%;
+            }
+
+            iframe {
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>GTA V</h1>
+
+    <h2>Audio</h2>
+    <audio controls>
+        <source src="media/h.mp3" type="audio/mpeg">
+        Brauzer audio formatini qo‘llab-quvvatlamaydi.
+    </audio>
+
+    <h2>Video</h2>
+    <video controls>
+        <source src="media/k.mp4" type="video/mp4">
+        Brauzer video formatini qo‘llab-quvvatlamaydi.
+    </video>
+
+    <h2>YouTube Video</h2>
+    <iframe 
+        src="https://www.youtube.com/embed/VQRLujxTm3c"
+        frameborder="0"
+        allowfullscreen>
+    </iframe>
+
+    <footer>
+        © 2026 MEDIA SITE
+    </footer>
+
+</body>
+</html>
